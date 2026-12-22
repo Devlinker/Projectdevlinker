@@ -1,8 +1,8 @@
 <footer class="bg-[#111] text-white pt-8 sm:pt-12">
 
     <div class="text-center border-b border-white/10 pb-5 sm:pb-6 px-4">
-        <img src="{{ asset('assets/images/footerlogo.png') }}" alt="Shopiqo"
-            class="mx-auto w-[280px] sm:w-[190px] md:w-[430px]">
+        <!-- <img src="{{ asset('assets/images/footerlogo.png') }}" alt="Shopiqo"
+            class="mx-auto w-[280px] sm:w-[190px] md:w-[430px]"> -->
     </div>
 
     <div class="max-w-7xl mx-auto px-6 py-10">
@@ -11,7 +11,7 @@
 
             <div class="w-full sm:w-[45%] lg:w-[22%]">
                 <div class="flex items-center gap-3 mb-4">
-                    <img src="{{ asset('assets/images/Shopiqologo.svg') }}" class="w-28">
+                    <!-- <img src="{{ asset('assets/images/Shopiqologo.svg') }}" class="w-28"> -->
                 </div>
 
                 <p class="text-sm text-gray-400 leading-relaxed max-w-[220px]">

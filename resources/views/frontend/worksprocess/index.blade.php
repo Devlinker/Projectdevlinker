@@ -106,7 +106,7 @@ standards.',
         <!-- top title -->
         <div class="text-center">
             <h1 class="text-[34px] sm:text-[48px] leading-none font-normal tracking-[-0.02em]">
-                How Shopiq Works
+                How to Works
             </h1>
 
             <p class="my-4 max-w-[620px] mx-auto text-[11px] sm:text-[14px] leading-[1.5] text-white/70">
