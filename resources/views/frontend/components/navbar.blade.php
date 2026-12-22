@@ -3,12 +3,12 @@
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-10">
             <div class="h-[64px] md:h-[68px] flex items-center justify-between gap-4">
 
-                <div class="flex items-center">
+                <!-- <div class="flex items-center">
                     <a href="/" class="shrink-0 flex items-center">
                         <img src="{{ asset('assets/images') }}" alt="Logo"
                             class="h-[34px] sm:h-[38px] md:h-[105px] w-auto object-contain">
                     </a>
-                </div>
+                </div> -->
 
                 <div class="hidden md:flex items-center gap-8 lg:gap-10">
                     <div>
