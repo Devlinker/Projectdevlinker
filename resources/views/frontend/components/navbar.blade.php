@@ -5,7 +5,7 @@
 
                 <div class="flex items-center">
                     <a href="/" class="shrink-0 flex items-center">
-                        <img src="{{ asset('assets/images/Shopiqologo.png') }}" alt="Logo"
+                        <img src="{{ asset('assets/images') }}" alt="Logo"
                             class="h-[34px] sm:h-[38px] md:h-[105px] w-auto object-contain">
                     </a>
                 </div>
